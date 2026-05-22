@@ -1,0 +1,102 @@
+.register__heading {
+    margin-top: 60px;
+
+    text-align: center;
+}
+
+.register__heading h2 {
+    color: #8B7969;
+
+    font-size: 35px;
+
+    font-weight: normal;
+}
+
+.register__content {
+    background-color: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* card */
+
+.register-form {
+    width: 50%;
+
+    margin: 50px auto;
+
+    padding: 80px;
+
+    border: 1px solid #C5B9B0;
+
+    border-radius: 8px;
+
+    background-color: #fff;
+}
+
+/* form group */
+
+.form__group {
+    margin-bottom: 40px;
+}
+
+/* label */
+
+.form__label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #8B7969;
+
+    font-size: 20px;
+}
+
+/* input */
+
+.form__group input {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    background-color: #F4F4F4;
+
+    box-sizing: border-box;
+}
+
+/* error */
+
+.form__error {
+    margin-top: 8px;
+
+    color: #FF5555;
+
+    font-size: 14px;
+}
+
+/* button */
+
+.form__button {
+    margin-top: 60px;
+
+    text-align: center;
+}
+
+.form__button-submit {
+    padding: 10px 40px;
+
+    border: none;
+
+    background-color: #82756A;
+
+    color: #fff;
+
+    cursor: pointer;
+}
+
+.form__button-submit:hover {
+    opacity: 0.8;
+}

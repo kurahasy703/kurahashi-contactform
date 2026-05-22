@@ -1,0 +1,91 @@
+/* 背景全体 */
+.login {
+    background: #f1ece7;
+    min-height: calc(100vh - 80px);
+    padding: 50px 0;
+}
+
+/* タイトル */
+.login__heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.login__heading h2 {
+    color: #8b7969;
+    font-size: 36px;
+    font-family: serif;
+    font-weight: normal;
+}
+
+/* フォーム枠 */
+.login-form {
+    width: 55%;
+    max-width: 700px;
+    min-width: 500px;
+
+    margin: 0 auto;
+    padding: 80px 120px;
+
+    background: #fff;
+    border: 1px solid #d9c6b5;
+    border-radius: 4px;
+
+    box-sizing: border-box;
+}
+
+/* 各項目 */
+.form__group {
+    margin-bottom: 40px;
+}
+
+/* ラベル */
+.form__group-title {
+    margin-bottom: 12px;
+}
+
+.form__label--item {
+    color: #8b7969;
+    font-size: 22px;
+    font-family: serif;
+}
+
+/* 入力欄 */
+.form__input--text input {
+    width: 100%;
+    height: 50px;
+
+    padding: 10px 15px;
+
+    border: none;
+    background: #f4f4f4;
+
+    font-size: 16px;
+    color: #8b7969;
+
+    box-sizing: border-box;
+}
+
+/* placeholder */
+.form__input--text input::placeholder {
+    color: #b8b8b8;
+}
+
+/* ボタン */
+.form__button {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.form__button-submit {
+    width: 120px;
+    height: 46px;
+
+    border: none;
+
+    background: #8b7969;
+    color: #fff;
+
+    font-size: 16px;
+    cursor: pointer;
+}

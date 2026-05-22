@@ -3,6 +3,8 @@
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use Laravel\Fortify\Fortify;
+use Illuminate\Pagination\Paginator;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -23,6 +25,17 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot()
     {
-        //
+        // ユーザー登録画面
+        Fortify::registerView(function () {
+            return view('auth.register');
+        });
+
+        // ログイン画面
+        Fortify::loginView(function () {
+            return view('auth.login');
+        });
+
+        // ページネーション
+        Paginator::useBootstrap();
     }
 }

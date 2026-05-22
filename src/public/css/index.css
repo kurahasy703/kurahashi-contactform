@@ -1,0 +1,246 @@
+/* =========================
+   全体
+========================= */
+
+body {
+    background-color: #F1ECE7;
+
+    color: #8B7969;
+
+    font-family: "Inika", "Times New Roman", serif;
+
+    margin: 0;
+}
+
+/* =========================
+   ヘッダー
+========================= */
+
+.header {
+    background-color: #fff;
+
+    border-bottom: 1px solid #E0DFDE;
+}
+
+.header__inner {
+    max-width: 1230px;
+
+    margin: 0 auto;
+
+    padding: 20px;
+}
+
+.header__logo {
+    color: #8B7969;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-size: 40px;
+
+    font-weight: normal;
+}
+
+/* =========================
+   フォーム全体
+========================= */
+
+.contact-form {
+    width: 70%;
+
+    margin: 0 auto;
+}
+
+/* タイトル */
+
+.contact-form__heading {
+    margin: 40px 0;
+
+    text-align: center;
+}
+
+.contact-form__heading h2 {
+    color: #8B7969;
+
+    font-size: 35px;
+
+    font-weight: normal;
+}
+
+/* =========================
+   form
+========================= */
+
+.form {
+    width: 100%;
+}
+
+/* 1行 */
+
+.form__group {
+    display: flex;
+
+    align-items: flex-start;
+
+    margin-bottom: 32px;
+}
+
+/* 左ラベル */
+
+.form__group-title {
+    width: 35%;
+
+    padding-top: 12px;
+}
+
+.form__label--item {
+    color: #8B7969;
+
+    font-size: 18px;
+}
+
+.form__label--required {
+    margin-left: 5px;
+
+    color: #FF9494;
+}
+
+/* 右入力欄 */
+
+.form__group-content {
+    width: 65%;
+}
+
+/* =========================
+   input共通
+========================= */
+
+.form__group-content input[type="text"],
+.form__group-content input[type="email"],
+.form__group-content select,
+.form__group-content textarea {
+    width: 100%;
+
+    padding: 12px 15px;
+
+    border: 1px solid #E3DED9;
+
+    background-color: #fff;
+
+    color: #8B7969;
+
+    font-size: 14px;
+
+    box-sizing: border-box;
+}
+
+/* placeholder */
+
+::placeholder {
+    color: #BEB1A6;
+}
+
+/* =========================
+   名前
+========================= */
+
+.form__name {
+    display: flex;
+
+    gap: 30px;
+}
+
+.form__name-item {
+    width: 50%;
+}
+
+/* =========================
+   性別
+========================= */
+
+.form__radio {
+    display: flex;
+
+    gap: 40px;
+
+    padding-top: 10px;
+}
+
+.form__radio label {
+    color: #8B7969;
+
+    font-size: 16px;
+}
+
+/* =========================
+   電話番号
+========================= */
+
+.form__tel {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.form__tel-item {
+    width: 30%;
+}
+
+.form__tel input {
+    text-align: center;
+}
+
+/* =========================
+   textarea
+========================= */
+
+.form textarea {
+    height: 180px;
+
+    resize: none;
+}
+
+/* =========================
+   エラー
+========================= */
+
+.form__error {
+    margin-top: 8px;
+
+    color: #FF5555;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+/* =========================
+   ボタン
+========================= */
+
+.form__button {
+    margin: 50px 0;
+
+    text-align: center;
+}
+
+.form__button-submit {
+    padding: 12px 45px;
+
+    border: none;
+
+    background-color: #82756A;
+
+    color: #fff;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.form__button-submit:hover {
+    opacity: 0.8;
+}

@@ -1,0 +1,50 @@
+.thanks {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.thanks__background {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 250px;
+    font-weight: bold;
+    color: #f4f4f4;
+    z-index: 0;
+    white-space: nowrap;
+    user-select: none;
+}
+
+.thanks__content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.thanks__message {
+    margin-bottom: 40px;
+    color: #8B7969;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: "sans-serif", "Meiryo", "Yu Gothic", "游ゴシック", sans-serif;
+}
+
+.thanks__button {
+    display: inline-block;
+    padding: 10px 40px;
+    background-color: #8B7969;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 2px;
+    transition: opacity 0.3s ease;
+}
+
+.thanks__button:hover {
+    opacity: 0.8;
+}

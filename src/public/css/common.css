@@ -1,0 +1,41 @@
+body {
+    font-family: 'Garamond', serif;
+    color: #8b7b7b;
+    background-color: #fff;
+    margin: 0;
+}
+
+.header {
+    border-bottom: 1px solid #e0dfde;
+    padding: 30px 0;
+    position: relative;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.header__logo {
+    font-size: 32px;
+    color: #8b7b7b;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.header__nav {
+    position: absolute;
+    right: 50px;
+}
+
+.header-nav__link {
+    background: none;
+    border: 1px solid #e0dfde;
+    color: #bfa6a6;
+    padding: 6px 16px;
+    cursor: pointer;
+    text-decoration: none;
+}

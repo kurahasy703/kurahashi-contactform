@@ -1,0 +1,197 @@
+.admin-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.admin-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+.admin__search-box {
+    background-color: #fdfcfb;
+    border: 1px solid #f0efee;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.admin__search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.admin__search-form input,
+.admin__search-form select {
+    padding: 12px;
+    border: 1px solid #e0dfde;
+    border-radius: 2px;
+    color: #8b7b7b;
+    font-size: 14px;
+    background-color: #fff;
+    box-sizing: border-box;
+    /* 横幅のズレを防止 */
+}
+
+.admin__search-form input.search-input__keyword {
+    width: 350px !important;
+
+}
+
+.admin__search-form .search-form__btn {
+    background-color: #8b7b7b;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.admin__search-form .search-form__reset {
+    background-color: #f4f4f4;
+    color: #8b7b7b;
+    border: 1px solid #e0dfde;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+/* 管理画面テーブル */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table__header {
+    background-color: #8b7b7b;
+    color: #fff;
+}
+
+.admin-table__header th {
+    padding: 18px;
+    font-weight: normal;
+    text-align: left;
+}
+
+.admin-table__data {
+    padding: 18px;
+    border-bottom: 1px solid #e0dfde;
+}
+
+.admin-table__row:hover {
+    background-color: #f9f9f9;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.modal:target {
+    display: block;
+}
+
+.modal-overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: block;
+}
+
+.modal-inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    width: 600px;
+    padding: 40px;
+    border-radius: 4px;
+}
+
+.delete-btn {
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.delete-form {
+    text-align: center;
+    margin-top: 30px;
+}
+.admin-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.export-btn {
+    background-color: #eadfdf;
+    color: #8b7b7b;
+    border: none;
+    padding: 8px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    /* 下線を消す */
+    display: inline-block;
+}
+.pagination nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.pagination ul {
+    display: flex;
+    list-style: none;
+    /* ●を消す */
+    padding: 0;
+    margin: 0;
+}
+
+
+.pagination span,
+.pagination a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid #e0dfde;
+    margin-left: -1px;
+    /* 枠線の重なりを調整 */
+    text-decoration: none;
+    color: #8b7b7b;
+    background-color: #fff;
+}
+
+
+.pagination span[aria-current="page"] span {
+    background-color: #8b7b7b;
+    color: #fff;
+}
+
+.modal-detail-table th {
+    white-space: nowrap;
+    width: 180px;
+    color: #8b7b7b;
+    font-weight: bold;
+    text-align: left;
+}
